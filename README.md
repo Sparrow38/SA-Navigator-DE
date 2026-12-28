@@ -4,6 +4,12 @@ An in-game collectible navigator for **Grand Theft Auto: San Andreas – The Def
 
 [Русская документация](README.ru.md) · [Download v0.39 (ZIP)](dist/SA_Navigator_v39.zip) · [Changelog](CHANGELOG.md)
 
+## Gameplay preview
+
+![Collectible categories: tags, horseshoes and snapshots](docs/screenshots/collectible-preview-v38.jpg)
+
+*Actual gameplay frames from v0.38, cropped and combined to show category notifications, progress, distance, elevation and native radar markers.*
+
 ## Features
 
 - Five categories: 100 graffiti tags, 50 snapshots, 50 horseshoes, 50 oysters and 70 unique stunt jumps.
@@ -75,6 +81,6 @@ The mod reads game memory to identify collectibles and writes native radar waypo
 
 **v0.39 is the current playable beta.** It has been manually exercised in-game by the project owner, but not exhaustively regression-tested. This repository preserves the tested package without changing the runtime files. The `source/` directory contains recovered launcher source; the shipped binary is the existing tested binary, not a fresh verified rebuild. See [source notes](source/README.md).
 
-Custom map icons are not part of this version. Screenshots will be added after capture in-game.
+Custom map icons are not part of this version. Full v0.39 GPS and map screenshots are planned.
 
 No game executable, game asset packages, save files or runtime logs are included. A distribution license has not yet been selected.
