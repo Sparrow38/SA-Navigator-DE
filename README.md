@@ -2,7 +2,7 @@
 
 An in-game collectible navigator for **Grand Theft Auto: San Andreas – The Definitive Edition** (Windows). Find the nearest remaining collectible and follow the game's native waypoint and vehicle GPS instead of checking an external map.
 
-[Русская документация](README.ru.md) · [Download v0.39 (ZIP)](dist/SA_Navigator_v39.zip) · [Changelog](CHANGELOG.md)
+[Русская документация](README.ru.md) · [Download v0.39 (ZIP)](dist/SA_Navigator_DE_v0.39-beta.zip) · [Changelog](CHANGELOG.md)
 
 ## Gameplay preview
 
@@ -30,7 +30,7 @@ Other game builds, storefront versions and compatibility with other radar mods h
 ## Installation
 
 1. Close the game and back up your saves.
-2. Download [SA_Navigator_v39.zip](dist/SA_Navigator_v39.zip) (open the file on GitHub and use Download raw file).
+2. Download [SA_Navigator_DE_v0.39-beta.zip](dist/SA_Navigator_DE_v0.39-beta.zip) (open the file on GitHub and use Download raw file).
 3. Extract the archive. Copy its `Win64` folder into the game's `Gameface/Binaries/` directory, merging the folders.
 4. If upgrading an older SA Navigator build, remove its own old ASI and CLEO mod folder first. Do not remove unrelated files.
 5. Start the game and load a save. Wait for the mod's loaded notification or for data to initialize. Navigation starts disabled; press F5 to enable it.
