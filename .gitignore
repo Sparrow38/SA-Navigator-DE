@@ -1,0 +1,21 @@
+# Runtime diagnostics and state
+*.log
+*.sav
+live.ini
+jump.ini
+gps.ini
+language.ini
+
+# Do not commit game executables, asset packs or local game settings
+SanAndreas.exe
+*.pak
+GameUserSettings.ini
+CustomSettings.ini
+
+# Build and editor outputs
+*.obj
+*.lib
+*.exp
+*.pdb
+__pycache__/
+.vscode/

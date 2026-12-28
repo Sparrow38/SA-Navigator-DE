@@ -1,0 +1,14 @@
+LIBRARY KERNEL32.dll
+EXPORTS
+ GetModuleFileNameW
+ CreateThread
+ CloseHandle
+ CreateJobObjectW
+ SetInformationJobObject
+ CreateProcessW
+ AssignProcessToJobObject
+ ResumeThread
+ Sleep
+ GetFileAttributesW
+ TerminateProcess
+ WaitForSingleObject
